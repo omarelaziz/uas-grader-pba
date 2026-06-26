@@ -1,0 +1,8 @@
+.env
+data/raw_form.csv
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+.venv/
+venv/
